@@ -1,0 +1,48 @@
+{
+  "name": "pumpfun-bonding-curve",
+  "version": "1.0.0",
+  "description": "Check how far any pump.fun coin is along its bonding curve, how much SOL is left to graduate, and whether it already migrated. CLI and Node library. Powered by memecoinapi.com.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "bin": {
+    "pumpfun-bonding-curve": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js",
+    "lib"
+  ],
+  "scripts": {
+    "test": "node --test test/run.test.js"
+  },
+  "keywords": [
+    "memecoin",
+    "solana",
+    "pumpfun",
+    "pump-fun",
+    "crypto",
+    "memecoin-api",
+    "solana-api",
+    "nodejs",
+    "cli",
+    "web3",
+    "bonding-curve",
+    "curve-progress",
+    "graduation",
+    "pumpswap",
+    "memecoin-trading",
+    "pumpfun-api",
+    "letsbonk",
+    "launchpad"
+  ],
+  "homepage": "https://memecoinapi.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blixtrade/pumpfun-bonding-curve.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

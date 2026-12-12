@@ -1,0 +1,16 @@
+{
+  "curve-progress": {
+    "mint": "8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump",
+    "pad": "pumpfun",
+    "pad_name": "pump.fun",
+    "decoded": true,
+    "progress_pct": 62.4,
+    "progress_basis": "tokens sold",
+    "state": "curve",
+    "graduated": false,
+    "quote": "SOL",
+    "quote_raised": 53.1,
+    "quote_to_graduate": 31.9,
+    "graduation_target": 85
+  }
+}
