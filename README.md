@@ -7,13 +7,13 @@ Check how far any pump.fun coin is along its bonding curve, how much SOL is left
   &nbsp;<a href="https://memecoinapi.com/keys"><b>Get an API key &rarr;</b></a>
 </p>
 
-![license](https://img.shields.io/badge/license-MIT-green) ![node](https://img.shields.io/badge/node-%3E%3D18-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
+[![npm version](https://img.shields.io/npm/v/pumpfun-bonding-curve?color=14f195)](https://www.npmjs.com/package/pumpfun-bonding-curve) [![npm downloads](https://img.shields.io/npm/dm/pumpfun-bonding-curve)](https://www.npmjs.com/package/pumpfun-bonding-curve) ![license](https://img.shields.io/badge/license-MIT-green) ![node](https://img.shields.io/badge/node-%3E%3D18-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
 
 ## Quick start
 
 ```bash
 export MEMECOINAPI_KEY=c2a_your_key        # PowerShell: $env:MEMECOINAPI_KEY="c2a_your_key"
-npx github:blixtrade/pumpfun-bonding-curve --help
+npx pumpfun-bonding-curve --help
 ```
 
 Make the key at [memecoinapi.com/keys](https://memecoinapi.com/keys). Each call costs a fraction of a cent from your credit; see [pricing](https://memecoinapi.com/pricing).
@@ -21,7 +21,7 @@ Make the key at [memecoinapi.com/keys](https://memecoinapi.com/keys). Each call 
 ## Use it from the terminal
 
 ```bash
-npx github:blixtrade/pumpfun-bonding-curve 8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump
+npx pumpfun-bonding-curve 8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump
 ```
 
 Add `--json` to any command for the raw answer.
@@ -36,7 +36,7 @@ Raised 53.1 SOL, 31.9 more to graduate.
 ## Use it from Node
 
 ```bash
-npm install github:blixtrade/pumpfun-bonding-curve
+npm install pumpfun-bonding-curve
 ```
 
 ```js
