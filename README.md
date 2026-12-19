@@ -2,12 +2,26 @@
 
 Check how far any pump.fun coin is along its bonding curve, how much SOL is left to graduate, and whether it already migrated. CLI and Node library.
 
+[![CI](https://github.com/blixtrade/pumpfun-bonding-curve/actions/workflows/test.yml/badge.svg)](https://github.com/blixtrade/pumpfun-bonding-curve/actions/workflows/test.yml) [![GitHub stars](https://img.shields.io/github/stars/blixtrade/pumpfun-bonding-curve?style=flat&color=14f195)](https://github.com/blixtrade/pumpfun-bonding-curve/stargazers) [![Good first issues](https://img.shields.io/github/issues/blixtrade/pumpfun-bonding-curve/good%20first%20issue?label=good%20first%20issues&color=7c3aed)](https://github.com/blixtrade/pumpfun-bonding-curve/labels/good%20first%20issue) ![Node 18+](https://img.shields.io/badge/node-%E2%89%A518-5FA04E) ![Dependencies: 0](https://img.shields.io/badge/dependencies-0-2ea44f) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+<p align="center">
+  <img src="assets/demo.svg" alt="pumpfun-bonding-curve demo" width="820">
+</p>
+
 <p>
   <a href="https://memecoinapi.com"><b>Powered by memecoinapi.com</b></a>: one API for pump.fun and every memecoin launchpad.
   &nbsp;<a href="https://memecoinapi.com/keys"><b>Get an API key &rarr;</b></a>
 </p>
 
 [![npm version](https://img.shields.io/npm/v/pumpfun-bonding-curve?color=14f195)](https://www.npmjs.com/package/pumpfun-bonding-curve) [![npm downloads](https://img.shields.io/npm/dm/pumpfun-bonding-curve)](https://www.npmjs.com/package/pumpfun-bonding-curve) ![license](https://img.shields.io/badge/license-MIT-green) ![node](https://img.shields.io/badge/node-%3E%3D18-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
+
+## Try it in 5 seconds (no API key)
+
+```bash
+npx github:blixtrade/pumpfun-bonding-curve --demo
+```
+
+Runs against bundled mainnet sample data with zero signup. Add `--json` for machine output or `--no-color` for plain text.
 
 ## Quick start
 
