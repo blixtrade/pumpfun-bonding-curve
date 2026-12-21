@@ -4,14 +4,18 @@
   "description": "Check how far any pump.fun coin is along its bonding curve, how much SOL is left to graduate, and whether it already migrated. CLI and Node library. Powered by memecoinapi.com.",
   "type": "module",
   "main": "index.js",
-  "exports": "./index.js",
+  "exports": {
+    "types": "./index.d.ts",
+    "import": "./index.js"
+  },
   "bin": {
     "pumpfun-bonding-curve": "cli.js"
   },
   "files": [
     "index.js",
     "cli.js",
-    "lib"
+    "lib",
+    "index.d.ts"
   ],
   "scripts": {
     "test": "node --test"
@@ -47,5 +51,6 @@
   },
   "bugs": {
     "url": "https://github.com/blixtrade/pumpfun-bonding-curve/issues"
-  }
+  },
+  "types": "./index.d.ts"
 }
