@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { run, API } from '../index.js';
+import { run, view, API } from '../index.js';
 
 const fx = JSON.parse(readFileSync(new URL('./fixtures.json', import.meta.url), 'utf8'));
 const routes = {
@@ -59,3 +59,6 @@ test('a bad address fails before any request', async () => {
   await assert.rejects(run({ ...cases[0].args, _: ['not-an-address', ...cases[0].args._.slice(1)] }), (e) => e.code === 'bad_address');
   assert.equal(calls.length, 0);
 });
+
+
+test('view clamps progress above 100 and below 0', () => { assert.ok(view({ mint: 'M', decoded: true, progress_pct: 150 }).includes('[' + '#'.repeat(20) + ']')); assert.ok(view({ mint: 'M', decoded: true, progress_pct: -20 }).includes('[' + '.'.repeat(20) + ']')); });
