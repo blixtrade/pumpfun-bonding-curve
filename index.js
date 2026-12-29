@@ -9,7 +9,8 @@ export const curveProgress = (mint, o = {}) => call('/v1/memecoin/token/' + addr
 
 export function view(d) {
   if (!d.decoded) return d.mint + '\nCurve not readable on this launchpad: ' + (d.reason || 'unknown');
-  const bar = '#'.repeat(Math.round((d.progress_pct || 0) / 5)).padEnd(20, '.');
+  const pctDone = Math.min(100, Math.max(0, d.progress_pct || 0));
+  const bar = '#'.repeat(Math.round(pctDone / 5)).padEnd(20, '.');
   return [
     d.mint + '  (' + (d.pad_name || d.pad) + ')',
     '[' + bar + '] ' + num(d.progress_pct, 1) + '%',
